@@ -94,9 +94,12 @@ footer{
     padding: 15px;
 }
 .explicacao{
-    background-color: aqua;
+    background-color: var(--destaque);
     padding: 10px;
     text-indent: 20px;
+    font-size: .6em;
+    width: auto;
+    height: auto;
 }
 .explicacao h2{
     text-align: center;
