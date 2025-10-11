@@ -61,11 +61,13 @@ main>article>.historia{
     display: grid;
     padding: 10px;
     border-radius: 20px;
+    text-indent: 20px;
 }
 main>article>.historia h2{
     font-size: 1.5em;
     font-family: var(--texto);
     padding: 10px;
+    
 }
 main>article>.historia p{
     text-indent: 10px;
@@ -78,16 +80,24 @@ main>article>.historia figure{
 .tcc{
     background-color: var(--destaque);
     display: block;
-    text-align: center;
     padding: 10px;
     border-radius: 20px;
 }
 .tcc h2{
     padding: 10px;
+    text-align: center;
 }
 
 footer{
     Background-color:var(--destaque) ;
     display: flex;
     padding: 15px;
+}
+.explicacao{
+    background-color: aqua;
+    padding: 10px;
+    text-indent: 20px;
+}
+.explicacao h2{
+    text-align: center;
 }
