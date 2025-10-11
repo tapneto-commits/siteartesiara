@@ -104,3 +104,11 @@ footer{
 .explicacao h2{
     text-align: center;
 }
+.metal{
+    text-align: center;
+}
+.obras{
+    background-color: var(--destaque);
+    text-indent: 20px;
+    font-size: .6em;
+}
