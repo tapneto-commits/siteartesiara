@@ -112,3 +112,7 @@ footer{
     text-indent: 20px;
     font-size: .6em;
 }
+.videos{
+    background-color: var(--destaque);
+    text-align: center;
+}
