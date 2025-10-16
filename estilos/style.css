@@ -17,11 +17,19 @@ body{
     line-height: 1.5em;
     background-color: var(--fundo-principal);
     color: black;
+    margin-top: 90px;
 }
+
 .site{
-    background-color:var(--destaque) ;
+    background-color:var(--destaque);
+    width: 100%;
     display: flex;
     padding: 15px;
+    border-radius: 20px;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    
 }
 .logo{
     color: var(--texto);
@@ -30,13 +38,14 @@ body{
     font-size: 1.5em;
     padding: 15px;
     border-radius: 10px;
+    
 }
 
 .menu ul {
     display: flex;
     list-style: none;
     gap: 0.5em;
-    font-family: cursive; 
+    font-family: cursive;
    
         
 }
@@ -46,7 +55,8 @@ body{
     font-weight: 600;
     padding: 10px; 
     transition: background-color 0.5s, color 0.5s; 
-    border-radius: 10px;     
+    border-radius: 10px; 
+        
 }
 .menu ul li a:hover{
     background-color: var(--destaque-inverso);

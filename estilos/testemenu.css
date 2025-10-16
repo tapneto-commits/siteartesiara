@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --fundo-principal: #f5f5f5;
+    --texto: #222;
+    --texto-inverso: #fff;
+    --destaque: #fff7bd ;
+    --destaque-inverso: #ccdead;
+    --fundo-card: #fff;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.5em;
+    background-color: var(--fundo-principal);
+    color: black;
+    margin-top: 90px;
+}
+
+.site{
+    background-color:aqua;
+    color: white;
+    width: 100%;
+    display: flex;
+    padding: 15px;
+    border-radius: 20px;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+        
+}
+.logo{
+    color: var(--texto);
+    text-align: start;
+    font-family: cursive;
+    font-size: 1.5em;
+    padding: 15px;
+    border-radius: 10px;
+    
+}
+.menu-mobile-toggle{
+    display: block;
+    font-size: 2rem;
+    background: none;
+    color: rgb(238, 3, 3);
+    cursor: pointer;
+}
+
+.menu ul {
+    display: flex;
+    /* display: none; */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    /* gap: 0.5em; */
+    font-family: cursive;       
+}
+.menu ul.open {
+    /* background-color: #444; */
+    /* display: block; */
+    /* width: 100%; */
+    /* left: 0; */
+
+}
+.menu ul li a{
+    text-decoration: none;
+    /* color: var(--texto); */
+    /* font-weight: 600; */
+    /* padding: 10px;  */
+    /* transition: background-color 0.5s, color 0.5s;  */
+    /* border-radius: 10px;  */
+        
+}
+.menu ul li a:hover{
+    /* background-color: var(--destaque-inverso); */
+    /* color: var(--fundo-card); */
+}
+
+main{
+    /* background-color: var(--fundo-principal); */
+}
+main>article>.historia{
+    /* background-color: var(--destaque); */
+    /* display: grid; */
+    /* padding: 10px; */
+    /* border-radius: 20px; */
+    /* text-indent: 20px; */
+}
+main>article>.historia h2{
+    /* font-size: 1.5em; */
+    /* font-family: var(--texto); */
+    /* padding: 10px; */
+    
+}
+main>article>.historia p{
+    /* text-indent: 10px; */
+    /* font-family: cursive; */
+}
+main>article>.historia figure{
+    /* text-align: center; */
+
+}
+.tcc{
+    /* background-color: var(--destaque); */
+    /* display: block; */
+    /* padding: 10px; */
+    /* border-radius: 20px; */
+}
+.tcc h2{
+    /* padding: 10px; */
+    /* text-align: center; */
+}
+
+footer{
+    /* Background-color:var(--destaque) ; */
+    /* display: flex; */
+    /* padding: 15px; */
+}
+.explicacao{
+    /* background-color: var(--destaque); */
+    /* padding: 10px; */
+    /* text-indent: 20px; */
+    /* font-size: .6em; */
+    /* width: auto; */
+    /* height: auto; */
+}
+.explicacao h2{
+    /* text-align: center; */
+}
+.metal{
+    /* text-align: center; */
+}
+.obras{
+    /* background-color: var(--destaque); */
+    /* text-indent: 20px; */
+    /* font-size: .6em; */
+}
+.videos{
+    /* background-color: var(--destaque); */
+    /* text-align: center; */
+}
